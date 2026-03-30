@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+
+# Environment files (never commit personal data)
+.env
+.env.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Personal data - never commit these
+*.pdf
+contacts.json
+contacts_min.json
+resume_b64.txt
+*_b64.txt
